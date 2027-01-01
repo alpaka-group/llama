@@ -210,6 +210,7 @@ namespace llama::mapping
                     if constexpr(VHBits::value() == 1 && (std::is_unsigned_v<Integral> || SignBit == SignBit::Discard))
                     {
                         bitpack1(ptr, static_cast<StoredIntegral>(bitOffset), value);
+                        return *this;
                     }
                 }
 
