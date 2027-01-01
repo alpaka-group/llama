@@ -1,4 +1,7 @@
 <map id="llama::internal::IsBoundedArray&lt; T[N]&gt;" name="llama::internal::IsBoundedArray&lt; T[N]&gt;">
-<area shape="rect" id="node1" title=" " alt="" coords="5,80,199,121"/>
-<area shape="rect" id="node2" title=" " alt="" coords="46,5,158,32"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="37,81,230,126"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,5,123,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="86,43,118,80,112,81,84,48"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="147,5,258,33"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="184,44,153,82,150,78,179,46"/>
 </map>

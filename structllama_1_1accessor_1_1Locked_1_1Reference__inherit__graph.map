@@ -1,4 +1,5 @@
 <map id="llama::accessor::Locked&lt; Mutex &gt;::Reference&lt; Ref, Value &gt;" name="llama::accessor::Locked&lt; Mutex &gt;::Reference&lt; Ref, Value &gt;">
-<area shape="rect" id="node1" title=" " alt="" coords="8,109,187,165"/>
-<area shape="rect" id="node2" href="$structllama_1_1ProxyRefOpMixin.html" title=" " alt="" coords="5,5,189,61"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="8,115,186,177"/>
+<area shape="rect" id="Node000002" href="$structllama_1_1ProxyRefOpMixin.html" title=" " alt="" coords="5,5,189,67"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="99,80,100,115,94,114,95,85"/>
 </map>

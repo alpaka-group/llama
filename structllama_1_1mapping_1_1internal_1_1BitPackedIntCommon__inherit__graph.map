@@ -1,6 +1,17 @@
 <map id="llama::mapping::internal::BitPackedIntCommon&lt; TArrayExtents, TRecordDim, Bits, SignBit, TLinearizeArrayIndexFunctor, TStoredIntegral &gt;" name="llama::mapping::internal::BitPackedIntCommon&lt; TArrayExtents, TRecordDim, Bits, SignBit, TLinearizeArrayIndexFunctor, TStoredIntegral &gt;">
-<area shape="rect" id="node1" title=" " alt="" coords="445,24,748,95"/>
-<area shape="rect" id="node2" href="$structllama_1_1mapping_1_1MappingBase.html" title=" " alt="" coords="167,5,397,47"/>
-<area shape="rect" id="node3" title=" " alt="" coords="5,13,119,39"/>
-<area shape="rect" id="node4" href="$structllama_1_1internal_1_1BoxedValue.html" title=" " alt="" coords="181,71,383,112"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="444,300,746,378"/>
+<area shape="rect" id="Node000005" href="$structllama_1_1mapping_1_1BitPackedIntAoS.html" title=" " alt="" coords="802,5,1155,169"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="651,287,717,233,793,178,810,171,814,168,796,183,720,237,654,292"/>
+<area shape="rect" id="Node000006" href="$structllama_1_1mapping_1_1BitPackedIntSoA.html" title=" " alt="" coords="794,192,1163,339"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="761,305,796,300,791,302,763,310"/>
+<area shape="rect" id="Node000007" href="$structllama_1_1mapping_1_1BitPackedIntAoS.html" title=" " alt="" coords="858,363,1099,459"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="762,368,860,388,855,389,762,373"/>
+<area shape="rect" id="Node000008" href="$structllama_1_1mapping_1_1BitPackedIntSoA.html" title=" " alt="" coords="871,483,1086,579"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="661,386,725,429,795,469,873,502,868,501,793,474,722,433,660,391"/>
+<area shape="rect" id="Node000002" href="$structllama_1_1mapping_1_1MappingBase.html" title=" " alt="" coords="166,282,396,327"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="411,316,446,322,441,323,412,322"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="5,291,118,318"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="132,302,167,303,163,306,134,307"/>
+<area shape="rect" id="Node000004" href="$structllama_1_1internal_1_1BoxedValue.html" title=" " alt="" coords="181,352,381,396"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="396,359,446,355,441,357,397,364"/>
 </map>

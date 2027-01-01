@@ -1,4 +1,9 @@
 <map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
-<area shape="rect" id="node1" title=" " alt="" coords="5,13,172,39"/>
-<area shape="rect" id="node2" href="$structllama_1_1ScopedUpdate.html" title=" " alt="" coords="220,5,412,47"/>
+<area shape="rect" id="Node000000" title=" " alt="" coords="5,108,83,135"/>
+<area shape="rect" id="Node000001" href="$structllama_1_1mapping_1_1FieldAccessCount.html" title=" " alt="" coords="131,5,387,67"/>
+<area shape="poly" id="edge88_Node000000_Node000001" title=" " alt="" coords="84,98,130,76,161,66,157,69,132,81,87,102"/>
+<area shape="rect" id="Node000002" href="$structllama_1_1mapping_1_1Heatmap.html" title=" " alt="" coords="163,91,354,152"/>
+<area shape="poly" id="edge89_Node000000_Node000002" title=" " alt="" coords="98,119,165,120,160,123,99,124"/>
+<area shape="rect" id="Node000003" href="$structllama_1_1mapping_1_1PermuteArrayIndex.html" title=" " alt="" coords="143,176,374,221"/>
+<area shape="poly" id="edge90_Node000000_Node000003" title=" " alt="" coords="85,140,132,162,168,175,162,176,130,167,84,146"/>
 </map>

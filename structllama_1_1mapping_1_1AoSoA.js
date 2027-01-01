@@ -1,7 +1,7 @@
 var structllama_1_1mapping_1_1AoSoA =
 [
     [ "LinearizeArrayIndexFunctor", "structllama_1_1mapping_1_1AoSoA.html#a992f9938705ae1fa52b8fd1560176da2", null ],
-    [ "Permuter", "structllama_1_1mapping_1_1AoSoA.html#a0263a10e0437f06d3eeafa51f8420145", null ],
+    [ "Permuter", "structllama_1_1mapping_1_1AoSoA.html#a21a06141a48bea02014cfb042961495a", null ],
     [ "AoSoA", "structllama_1_1mapping_1_1AoSoA.html#a9930e6bb6922a8862ca257332225ac16", null ],
     [ "AoSoA", "structllama_1_1mapping_1_1AoSoA.html#a41d2adfaf23329345a7d89493a0862d0", null ],
     [ "blobNrAndOffset", "structllama_1_1mapping_1_1AoSoA.html#a36ce881ac905be576ac2745345e94176", null ],

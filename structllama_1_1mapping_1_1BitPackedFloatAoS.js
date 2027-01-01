@@ -1,7 +1,7 @@
 var structllama_1_1mapping_1_1BitPackedFloatAoS =
 [
     [ "LinearizeArrayIndexFunctor", "structllama_1_1mapping_1_1BitPackedFloatAoS.html#a8e5278acd858c456284f0d22b2a60b06", null ],
-    [ "Permuter", "structllama_1_1mapping_1_1BitPackedFloatAoS.html#a0f9154f2a08ef35ca6b6b04575db985f", null ],
+    [ "Permuter", "structllama_1_1mapping_1_1BitPackedFloatAoS.html#ac78fb3f8b72ecedddd6cb9f05fdc8865", null ],
     [ "StoredIntegral", "structllama_1_1mapping_1_1BitPackedFloatAoS.html#a75ee95fefffa55a10634b41e8622dea7", null ],
     [ "BitPackedFloatAoS", "structllama_1_1mapping_1_1BitPackedFloatAoS.html#a3feaf3d1436d3b4f06003f5177f725a6", null ],
     [ "blobSize", "structllama_1_1mapping_1_1BitPackedFloatAoS.html#af8cd2d5bc9e963379d1870db32e6467c", null ],

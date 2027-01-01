@@ -1,4 +1,5 @@
 <map id="llama::mapping::Projection&lt; TArrayExtents, TRecordDim, InnerMapping, TProjectionMap &gt;" name="llama::mapping::Projection&lt; TArrayExtents, TRecordDim, InnerMapping, TProjectionMap &gt;">
-<area shape="rect" id="node1" title=" " alt="" coords="357,5,596,61"/>
-<area shape="rect" id="node2" title=" " alt="" coords="5,5,309,61"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="357,5,595,67"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,5,309,67"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="324,34,359,36,354,36,324,39"/>
 </map>

@@ -1,5 +1,7 @@
 <map id="llama::Tuple&lt; TFirstElement, RestElements... &gt;" name="llama::Tuple&lt; TFirstElement, RestElements... &gt;">
-<area shape="rect" id="node1" title="Tuple class like std::tuple but suitable for use with offloading devices like GPUs." alt="" coords="287,46,497,87"/>
-<area shape="rect" id="node2" href="$structllama_1_1internal_1_1TupleLeaf.html" title=" " alt="" coords="19,5,225,61"/>
-<area shape="rect" id="node3" href="$structllama_1_1Tuple.html" title=" " alt="" coords="5,85,239,112"/>
+<area shape="rect" id="Node000001" title="Tuple class like std::tuple but suitable for use with offloading devices like GPUs." alt="" coords="286,48,495,93"/>
+<area shape="rect" id="Node000002" href="$structllama_1_1internal_1_1TupleLeaf.html" title=" " alt="" coords="19,5,224,67"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="240,49,288,57,282,58,240,54"/>
+<area shape="rect" id="Node000003" href="$structllama_1_1Tuple.html" title=" " alt="" coords="5,92,238,119"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="249,86,282,85,288,84,249,92"/>
 </map>

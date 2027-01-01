@@ -1,5 +1,7 @@
 <map id="llama::RecordRef&lt; TView, TBoundRecordCoord, OwnView &gt;::Loader" name="llama::RecordRef&lt; TView, TBoundRecordCoord, OwnView &gt;::Loader">
-<area shape="rect" id="node1" title=" " alt="" coords="13,200,240,256"/>
-<area shape="rect" id="node2" href="$structllama_1_1RecordRef.html" title=" " alt="" coords="5,96,248,137"/>
-<area shape="rect" id="node3" title=" " alt="" coords="18,5,235,47"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="13,217,239,279"/>
+<area shape="rect" id="Node000002" href="$structllama_1_1RecordRef.html" title=" " alt="" coords="5,99,247,144"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="128,157,129,217,123,216,124,161"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="18,5,234,50"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="127,63,129,99,123,98,125,68"/>
 </map>

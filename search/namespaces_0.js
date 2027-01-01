@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['alpaka_940',['alpaka',['../namespacealpaka.html',1,'']]]
+  ['alpaka_0',['alpaka',['../namespacealpaka.html',1,'']]]
 ];

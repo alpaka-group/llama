@@ -1,5 +1,7 @@
 <map id="llama::ArrayIndexRange&lt; ArrayExtents &gt;" name="llama::ArrayIndexRange&lt; ArrayExtents &gt;">
-<area shape="rect" id="node1" title="Range allowing to iterate over all indices in an ArrayExtents." alt="" coords="5,199,184,240"/>
-<area shape="rect" id="node2" href="$structllama_1_1ArrayExtents.html" title=" " alt="" coords="19,109,170,151"/>
-<area shape="rect" id="node3" href="$structllama_1_1Array.html" title=" " alt="" coords="15,5,174,61"/>
+<area shape="rect" id="Node000001" title="Range allowing to iterate over all indices in an ArrayExtents." alt="" coords="5,208,184,252"/>
+<area shape="rect" id="Node000002" href="$structllama_1_1ArrayExtents.html" title=" " alt="" coords="19,115,170,160"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="96,173,97,208,92,207,93,177"/>
+<area shape="rect" id="Node000003" href="$structllama_1_1Array.html" title=" " alt="" coords="15,5,174,67"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="95,80,97,115,92,114,94,85"/>
 </map>

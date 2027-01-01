@@ -1,4 +1,9 @@
 <map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
-<area shape="rect" id="node1" href="$structllama_1_1ProxyRefOpMixin.html" title=" " alt="" coords="5,5,204,47"/>
-<area shape="rect" id="node2" href="$structllama_1_1mapping_1_1internal_1_1NullReference.html" title=" " alt="" coords="252,5,435,47"/>
+<area shape="rect" id="Node000000" href="$structllama_1_1ProxyRefOpMixin.html" title=" " alt="" coords="5,14,240,92"/>
+<area shape="rect" id="Node000001" href="$structllama_1_1ScopedUpdate_3_01Reference_00_01std_1_1enable__if__t_3_01std_1_1is__fundamental__e14f71eb64730a69a1b74dea5c5f8b59.html" title=" " alt="" coords="288,5,518,101"/>
+<area shape="poly" id="edge83_Node000000_Node000001" title=" " alt="" coords="255,51,290,53,285,54,256,56"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="39,125,206,152"/>
+<area shape="poly" id="edge84_Node000002_Node000001" title=" " alt="" coords="186,117,239,101,285,90,290,88,240,106,188,122"/>
+<area shape="rect" id="Node000003" href="$structllama_1_1ScopedUpdate.html" title=" " alt="" coords="307,126,498,170"/>
+<area shape="poly" id="edge85_Node000002_Node000003" title=" " alt="" coords="221,139,309,144,304,145,221,144"/>
 </map>

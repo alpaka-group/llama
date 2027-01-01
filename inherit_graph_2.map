@@ -1,3 +1,7 @@
 <map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
-<area shape="rect" id="node1" href="$structllama_1_1accessor_1_1Const.html" title="Allows only read access by qualifying the references to memory with const." alt="" coords="5,5,175,32"/>
+<area shape="rect" id="Node000000" title=" " alt="" coords="27,5,225,50"/>
+<area shape="rect" id="Node000001" href="$structllama_1_1mapping_1_1internal_1_1BitPackedIntRef.html" title=" " alt="" coords="295,23,517,136"/>
+<area shape="poly" id="edge3_Node000000_Node000001" title=" " alt="" coords="240,46,297,58,291,60,241,52"/>
+<area shape="rect" id="Node000002" href="$structllama_1_1ProxyRefOpMixin.html" title=" " alt="" coords="5,74,247,187"/>
+<area shape="poly" id="edge4_Node000002_Node000001" title=" " alt="" coords="261,103,297,99,292,100,263,108"/>
 </map>

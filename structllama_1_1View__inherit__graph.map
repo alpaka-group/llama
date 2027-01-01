@@ -1,5 +1,7 @@
 <map id="llama::View&lt; TMapping, TBlobType, TAccessor &gt;" name="llama::View&lt; TMapping, TBlobType, TAccessor &gt;">
-<area shape="rect" id="node1" title=" " alt="" coords="36,80,219,121"/>
-<area shape="rect" id="node2" title=" " alt="" coords="5,5,92,32"/>
-<area shape="rect" id="node3" href="$structllama_1_1accessor_1_1Default.html" title="Default accessor. Passes through the given reference." alt="" coords="116,5,296,32"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="35,81,216,126"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,5,91,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="72,42,107,80,102,81,70,47"/>
+<area shape="rect" id="Node000003" href="$structllama_1_1accessor_1_1Default.html" title="Default accessor. Passes through the given reference." alt="" coords="114,5,294,33"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="183,43,148,82,145,78,178,46"/>
 </map>

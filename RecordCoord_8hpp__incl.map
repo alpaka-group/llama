@@ -1,9 +1,16 @@
 <map id="/home/runner/work/llama/llama/include/llama/RecordCoord.hpp" name="/home/runner/work/llama/llama/include/llama/RecordCoord.hpp">
-<area shape="rect" id="node1" title=" " alt="" coords="91,5,362,47"/>
-<area shape="rect" id="node2" href="$Meta_8hpp.html" title=" " alt="" coords="92,95,175,121"/>
-<area shape="rect" id="node3" href="$macros_8hpp.html" title=" " alt="" coords="5,169,104,196"/>
-<area shape="rect" id="node5" title=" " alt="" coords="199,95,255,121"/>
-<area shape="rect" id="node6" title=" " alt="" coords="279,95,355,121"/>
-<area shape="rect" id="node7" title=" " alt="" coords="379,95,471,121"/>
-<area shape="rect" id="node4" title=" " alt="" coords="129,169,255,196"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="91,5,361,50"/>
+<area shape="rect" id="Node000002" href="$Meta_8hpp.html" title=" " alt="" coords="92,98,174,126"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="204,49,161,90,157,85,199,52"/>
+<area shape="rect" id="Node000003" href="$macros_8hpp.html" title=" " alt="" coords="5,174,103,201"/>
+<area shape="poly" id="edge4_Node000001_Node000003" title=" " alt="" coords="148,52,113,72,81,100,66,128,58,159,54,157,61,126,77,96,110,68,152,49"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="198,98,254,126"/>
+<area shape="poly" id="edge5_Node000001_Node000005" title=" " alt="" coords="228,48,228,84,224,81,224,53"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="278,98,353,126"/>
+<area shape="poly" id="edge6_Node000001_Node000006" title=" " alt="" coords="250,48,292,87,287,87,249,53"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="378,98,469,126"/>
+<area shape="poly" id="edge7_Node000001_Node000007" title=" " alt="" coords="279,48,380,91,375,92,278,53"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="121,125,81,165,77,161,116,127"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="127,174,253,201"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="144,124,173,162,168,161,142,129"/>
 </map>

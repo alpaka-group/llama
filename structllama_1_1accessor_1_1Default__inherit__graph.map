@@ -1,8 +1,14 @@
 <map id="llama::accessor::Default" name="llama::accessor::Default">
-<area shape="rect" id="node1" title="Default accessor. Passes through the given reference." alt="" coords="5,78,185,105"/>
-<area shape="rect" id="node2" href="$structllama_1_1accessor_1_1internal_1_1StackedLeave.html" title=" " alt="" coords="233,37,448,79"/>
-<area shape="rect" id="node6" href="$structllama_1_1View.html" title=" " alt="" coords="249,103,432,144"/>
-<area shape="rect" id="node3" href="$structllama_1_1accessor_1_1Stacked.html" title=" " alt="" coords="496,5,679,47"/>
-<area shape="rect" id="node5" href="$structllama_1_1accessor_1_1Stacked.html" title=" " alt="" coords="496,71,679,112"/>
-<area shape="rect" id="node4" href="$structllama_1_1accessor_1_1Stacked_3_01FirstAccessor_00_01MoreAccessors_8_8_8_01_4.html" title=" " alt="" coords="727,5,983,47"/>
+<area shape="rect" id="Node000001" title="Default accessor. Passes through the given reference." alt="" coords="5,108,185,136"/>
+<area shape="rect" id="Node000002" href="$structllama_1_1accessor_1_1internal_1_1StackedLeave.html" title=" " alt="" coords="233,65,446,110"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="200,105,235,102,229,104,201,110"/>
+<area shape="rect" id="Node000006" href="$structllama_1_1View.html" title=" " alt="" coords="249,135,430,179"/>
+<area shape="poly" id="edge6_Node000001_Node000006" title=" " alt="" coords="200,135,251,144,245,144,200,140"/>
+<area shape="rect" id="Node000003" href="$structllama_1_1accessor_1_1Stacked.html" title=" " alt="" coords="494,5,676,50"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="447,59,496,49,491,51,449,64"/>
+<area shape="rect" id="Node000004" href="$structllama_1_1accessor_1_1Stacked_3_01FirstAccessor_00_01MoreAccessors_8_8_8_01_4.html" title=" " alt="" coords="724,36,980,81"/>
+<area shape="poly" id="edge4_Node000002_Node000004" title=" " alt="" coords="461,78,727,65,721,66,462,83"/>
+<area shape="rect" id="Node000005" href="$structllama_1_1accessor_1_1Stacked.html" title=" " alt="" coords="494,125,676,170"/>
+<area shape="poly" id="edge5_Node000002_Node000005" title=" " alt="" coords="448,112,496,126,491,125,448,117"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="692,37,727,43,721,44,692,43"/>
 </map>

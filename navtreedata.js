@@ -45,7 +45,7 @@ var NAVTREE =
         [ "Functions", "functions_func.html", "functions_func" ],
         [ "Variables", "functions_vars.html", null ],
         [ "Typedefs", "functions_type.html", null ],
-        [ "Related Functions", "functions_rela.html", null ]
+        [ "Related Symbols", "functions_rela.html", null ]
       ] ]
     ] ],
     [ "Files", "files.html", [
@@ -61,13 +61,17 @@ var NAVTREE =
 var NAVTREEINDEX =
 [
 "Accessors_8hpp.html",
-"RecordRef_8hpp.html#a635c2eba497b5d93cbf2dd0b3046c5f8",
-"namespacellama.html#a4d7c3018578c28fe8a22d817570dbfca",
-"namespacellama_1_1mapping_1_1internal.html#ad1b877c1fd20f7c0a269b0160fc16b79",
-"structllama_1_1RecordRef.html#ad52b41ada501955c1808b973dfc1d153",
-"structllama_1_1internal_1_1FlattenRecordDimImpl.html#abf81f10f5d6076d1caedee436f9894ea",
-"structllama_1_1mapping_1_1Heatmap.html#a61de2bd56eb559805fbc861a7d6c99a7"
+"namespacellama.html#aae03df933faef61723569d4655563bbe",
+"structllama_1_1Array.html#a23daa97b399455f659f57512aaf59eb2",
+"structllama_1_1Iterator.html#a9e213325f5a69c320be804d24e0b1ccd",
+"structllama_1_1ScopedUpdate_3_01Reference_00_01std_1_1enable__if__t_3_01std_1_1is__fundamental__e14f71eb64730a69a1b74dea5c5f8b59.html#ae257df6f897f467d5cba50ff7a599325",
+"structllama_1_1View.html#aa827a9b348f8608d209b74065c33fea9",
+"structllama_1_1internal_1_1GetTypeImpl.html",
+"structllama_1_1mapping_1_1BindBytesplit.html#af6f67dfb2ab8ad468eac3e071a229975",
+"structllama_1_1mapping_1_1One.html#a012a6612c147f9b5f9b977bfe46d3ae1",
+"structllama_1_1mapping_1_1internal_1_1PartitionFoldOpImpl.html#a4831ff06df024fabf183a6fd99694de9"
 ];
 
-var SYNCONMSG = 'click to disable panel synchronisation';
-var SYNCOFFMSG = 'click to enable panel synchronisation';
+var SYNCONMSG = 'click to disable panel synchronization';
+var SYNCOFFMSG = 'click to enable panel synchronization';
+var LISTOFALLMEMBERS = 'List of all members';

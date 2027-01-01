@@ -1,5 +1,7 @@
 <map id="/home/runner/work/llama/llama/include/llama/mapping/Projection.hpp" name="/home/runner/work/llama/llama/include/llama/mapping/Projection.hpp">
-<area shape="rect" id="node1" title=" " alt="" coords="125,5,341,61"/>
-<area shape="rect" id="node2" href="$Byteswap_8hpp.html" title=" " alt="" coords="5,109,221,165"/>
-<area shape="rect" id="node3" href="$ChangeType_8hpp.html" title=" " alt="" coords="245,109,461,165"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="125,5,341,67"/>
+<area shape="rect" id="Node000002" href="$Byteswap_8hpp.html" title=" " alt="" coords="5,115,221,177"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="191,76,148,117,145,112,186,79"/>
+<area shape="rect" id="Node000003" href="$ChangeType_8hpp.html" title=" " alt="" coords="245,115,461,177"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="279,75,322,115,317,114,277,80"/>
 </map>

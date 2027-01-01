@@ -1,4 +1,7 @@
 <map id="llama::internal::IsProxyReferenceImpl&lt; R, std::void_t&lt; typename R::value_type, decltype(static_cast&lt; typename R::value_type &gt;(std::declval&lt; R &amp; &gt;())), decltype(std::declval&lt; R &amp; &gt;()=std::declval&lt; typename R::value_type &gt;())&gt; &gt;" name="llama::internal::IsProxyReferenceImpl&lt; R, std::void_t&lt; typename R::value_type, decltype(static_cast&lt; typename R::value_type &gt;(std::declval&lt; R &amp; &gt;())), decltype(std::declval&lt; R &amp; &gt;()=std::declval&lt; typename R::value_type &gt;())&gt; &gt;">
-<area shape="rect" id="node1" title=" " alt="" coords="308,5,560,135"/>
-<area shape="rect" id="node2" title=" " alt="" coords="5,35,260,105"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="307,5,558,152"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="73,26,191,54"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="206,47,309,61,304,63,206,52"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="5,78,259,157"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="274,96,309,94,303,95,275,102"/>
 </map>

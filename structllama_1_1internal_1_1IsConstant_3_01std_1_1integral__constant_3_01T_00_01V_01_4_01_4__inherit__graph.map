@@ -1,4 +1,7 @@
 <map id="llama::internal::IsConstant&lt; std::integral_constant&lt; T, V &gt; &gt;" name="llama::internal::IsConstant&lt; std::integral_constant&lt; T, V &gt; &gt;">
-<area shape="rect" id="node1" title=" " alt="" coords="5,80,200,136"/>
-<area shape="rect" id="node2" title=" " alt="" coords="47,5,159,32"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="37,81,230,143"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,5,123,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="84,43,113,80,108,81,82,48"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="147,5,258,33"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="186,44,158,82,155,79,181,47"/>
 </map>

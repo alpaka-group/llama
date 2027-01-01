@@ -1,7 +1,7 @@
 var structllama_1_1mapping_1_1internal_1_1BitPackedIntCommon =
 [
     [ "Base", "structllama_1_1mapping_1_1internal_1_1BitPackedIntCommon.html#a1f3189f1a9d7021e4774c7c13e51b68f", null ],
-    [ "IsAllowedFieldType", "structllama_1_1mapping_1_1internal_1_1BitPackedIntCommon.html#a80dcaa71f6e62bf0b4d0a3b69f9406de", null ],
+    [ "IsAllowedFieldType", "structllama_1_1mapping_1_1internal_1_1BitPackedIntCommon.html#a70b90a3d1fc156bc68f24d1bbfaf61bc", null ],
     [ "IsFieldTypeSmallerOrEqualStorageIntegral", "structllama_1_1mapping_1_1internal_1_1BitPackedIntCommon.html#a8f403c3b479257eab7d51b83528950b8", null ],
     [ "LinearizeArrayIndexFunctor", "structllama_1_1mapping_1_1internal_1_1BitPackedIntCommon.html#a87be171e82345d6da98b5dc5a886a9d6", null ],
     [ "size_type", "structllama_1_1mapping_1_1internal_1_1BitPackedIntCommon.html#a2cbefd0cb2908d81a99eaf3d919ca269", null ],

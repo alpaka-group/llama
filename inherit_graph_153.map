@@ -1,3 +1,25 @@
 <map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
-<area shape="rect" id="node1" href="$structllama_1_1SimdTraits.html" title=" " alt="" coords="5,5,152,47"/>
+<area shape="rect" id="Node000000" title=" " alt="" coords="5,100,146,128"/>
+<area shape="rect" id="Node000001" href="$structllama_1_1internal_1_1IsComputed_3_01Mapping_00_01RecordCoord_00_01std_1_1void__t_3_01declt31ec39d02aa75d5ea3308109fe018112.html" title=" " alt="" coords="196,5,443,84"/>
+<area shape="poly" id="edge91_Node000000_Node000001" title=" " alt="" coords="139,94,197,78,194,82,143,98"/>
+<area shape="rect" id="Node000006" href="$structllama_1_1internal_1_1IsProxyReferenceImpl_3_01R_00_01std_1_1void__t_3_01typename_01R_1_1vaf29d5bd88afd76084d03518114f19340.html" title=" " alt="" coords="194,109,445,255"/>
+<area shape="poly" id="edge92_Node000000_Node000006" title=" " alt="" coords="142,130,196,145,191,148,144,135"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="17,398,134,425"/>
+<area shape="poly" id="edge94_Node000002_Node000001" title=" " alt="" coords="127,387,144,371,163,335,170,300,169,267,165,233,161,200,161,166,170,131,192,95,207,82,204,87,196,98,175,133,166,167,166,200,170,233,175,266,175,301,168,337,148,374,131,391"/>
+<area shape="poly" id="edge96_Node000002_Node000006" title=" " alt="" coords="123,388,144,371,161,345,168,320,175,294,192,266,206,253,203,258,196,269,180,296,173,321,166,347,148,374,127,391"/>
+<area shape="rect" id="Node000003" href="$structllama_1_1internal_1_1IsBoundedArray_3_01T_0fN_0e_4.html" title=" " alt="" coords="223,280,416,324"/>
+<area shape="poly" id="edge93_Node000002_Node000003" title=" " alt="" coords="115,388,144,370,167,351,192,334,225,323,221,326,195,339,171,356,147,375,119,392"/>
+<area shape="rect" id="Node000005" href="$structllama_1_1internal_1_1IsConstant_3_01std_1_1integral__constant_3_01T_00_01V_01_4_01_4.html" title=" " alt="" coords="223,348,416,410"/>
+<area shape="poly" id="edge95_Node000002_Node000005" title=" " alt="" coords="148,399,224,390,220,394,150,404"/>
+<area shape="rect" id="Node000007" href="$structllama_1_1internal_1_1IsBoundedArray.html" title=" " alt="" coords="223,434,416,479"/>
+<area shape="poly" id="edge97_Node000002_Node000007" title=" " alt="" coords="149,422,225,437,220,440,150,428"/>
+<area shape="rect" id="Node000008" href="$structllama_1_1internal_1_1IsComputed.html" title=" " alt="" coords="218,503,420,565"/>
+<area shape="poly" id="edge98_Node000002_Node000008" title=" " alt="" coords="106,432,148,461,195,489,221,502,216,503,192,494,145,466,106,437"/>
+<area shape="rect" id="Node000009" href="$structllama_1_1internal_1_1IsConstant.html" title=" " alt="" coords="204,590,435,617"/>
+<area shape="poly" id="edge99_Node000002_Node000009" title=" " alt="" coords="89,437,107,470,130,508,160,544,195,574,221,589,216,589,192,579,156,548,126,511,103,473,88,442"/>
+<area shape="rect" id="Node000010" href="$structllama_1_1internal_1_1IsProxyReferenceImpl.html" title=" " alt="" coords="205,641,434,686"/>
+<area shape="poly" id="edge100_Node000002_Node000010" title=" " alt="" coords="85,437,101,481,123,532,154,583,174,606,195,627,215,641,209,640,192,631,170,610,150,586,118,534,96,483,84,443"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="20,334,131,361"/>
+<area shape="poly" id="edge101_Node000004_Node000003" title=" " alt="" coords="145,332,225,318,221,322,148,337"/>
+<area shape="poly" id="edge102_Node000004_Node000005" title=" " alt="" coords="146,354,224,365,220,368,147,359"/>
 </map>

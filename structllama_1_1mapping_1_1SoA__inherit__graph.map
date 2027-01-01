@@ -1,5 +1,7 @@
 <map id="llama::mapping::SoA&lt; TArrayExtents, TRecordDim, TBlobs, TSubArrayAlignment, TLinearizeArrayIndexFunctor, PermuteFieldsSingleBlob &gt;" name="llama::mapping::SoA&lt; TArrayExtents, TRecordDim, TBlobs, TSubArrayAlignment, TLinearizeArrayIndexFunctor, PermuteFieldsSingleBlob &gt;">
-<area shape="rect" id="node1" title=" " alt="" coords="11,169,231,255"/>
-<area shape="rect" id="node2" href="$structllama_1_1mapping_1_1MappingBase.html" title=" " alt="" coords="5,80,236,121"/>
-<area shape="rect" id="node3" title=" " alt="" coords="64,5,177,32"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="11,174,230,269"/>
+<area shape="rect" id="Node000002" href="$structllama_1_1mapping_1_1MappingBase.html" title=" " alt="" coords="5,81,236,126"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="122,139,123,174,118,172,119,143"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="64,5,177,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="121,46,123,81,118,80,120,51"/>
 </map>

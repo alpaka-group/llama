@@ -1,4 +1,7 @@
 <map id="llama::internal::IsComputed&lt; Mapping, RecordCoord, std::void_t&lt; decltype(Mapping::isComputed(RecordCoord{}))&gt; &gt;" name="llama::internal::IsComputed&lt; Mapping, RecordCoord, std::void_t&lt; decltype(Mapping::isComputed(RecordCoord{}))&gt; &gt;">
-<area shape="rect" id="node1" title=" " alt="" coords="5,109,253,180"/>
-<area shape="rect" id="node2" title=" " alt="" coords="40,5,219,61"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="26,115,273,194"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,22,123,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="83,60,123,114,118,115,81,65"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="147,5,325,67"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="207,78,180,117,176,113,202,81"/>
 </map>

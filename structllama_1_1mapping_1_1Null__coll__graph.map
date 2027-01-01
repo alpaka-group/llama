@@ -1,5 +1,7 @@
 <map id="llama::mapping::Null&lt; TArrayExtents, TRecordDim &gt;" name="llama::mapping::Null&lt; TArrayExtents, TRecordDim &gt;">
-<area shape="rect" id="node1" title=" " alt="" coords="5,169,236,211"/>
-<area shape="rect" id="node2" href="$structllama_1_1mapping_1_1MappingBase.html" title=" " alt="" coords="5,80,236,121"/>
-<area shape="rect" id="node3" title=" " alt="" coords="64,5,177,32"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,174,236,218"/>
+<area shape="rect" id="Node000002" href="$structllama_1_1mapping_1_1MappingBase.html" title=" " alt="" coords="5,81,236,126"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="122,139,123,175,118,172,119,143"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="64,5,177,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="122,46,123,81,118,80,119,51"/>
 </map>

@@ -1,5 +1,7 @@
 <map id="/home/runner/work/llama/llama/include/llama/Meta.hpp" name="/home/runner/work/llama/llama/include/llama/Meta.hpp">
-<area shape="rect" id="node1" title=" " alt="" coords="13,5,233,47"/>
-<area shape="rect" id="node2" href="$macros_8hpp.html" title=" " alt="" coords="5,95,104,121"/>
-<area shape="rect" id="node3" title=" " alt="" coords="129,95,255,121"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="12,5,232,50"/>
+<area shape="rect" id="Node000002" href="$macros_8hpp.html" title=" " alt="" coords="5,98,103,126"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="106,49,77,88,73,84,102,52"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="127,98,253,126"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="141,48,172,86,167,86,139,53"/>
 </map>

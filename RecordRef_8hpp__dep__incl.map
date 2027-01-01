@@ -1,5 +1,7 @@
 <map id="/home/runner/work/llama/llama/include/llama/RecordRef.hpp" name="/home/runner/work/llama/llama/include/llama/RecordRef.hpp">
-<area shape="rect" id="node1" title=" " alt="" coords="113,5,366,47"/>
-<area shape="rect" id="node2" href="$Simd_8hpp.html" title=" " alt="" coords="5,95,225,136"/>
-<area shape="rect" id="node3" href="$Vector_8hpp.html" title=" " alt="" coords="250,95,477,136"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="112,5,364,50"/>
+<area shape="rect" id="Node000002" href="$Simd_8hpp.html" title=" " alt="" coords="5,98,225,143"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="199,58,146,100,143,95,194,60"/>
+<area shape="rect" id="Node000003" href="$Vector_8hpp.html" title=" " alt="" coords="248,98,475,143"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="280,57,335,98,329,97,278,62"/>
 </map>

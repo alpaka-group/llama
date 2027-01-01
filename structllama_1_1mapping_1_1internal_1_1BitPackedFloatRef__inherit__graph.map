@@ -1,6 +1,9 @@
 <map id="llama::mapping::internal::BitPackedFloatRef&lt; Float, StoredIntegralCV, VHExp, VHMan, SizeType &gt;" name="llama::mapping::internal::BitPackedFloatRef&lt; Float, StoredIntegralCV, VHExp, VHMan, SizeType &gt;">
-<area shape="rect" id="node1" title=" " alt="" coords="263,34,463,105"/>
-<area shape="rect" id="node2" title=" " alt="" coords="77,5,143,32"/>
-<area shape="rect" id="node3" title=" " alt="" coords="75,56,145,83"/>
-<area shape="rect" id="node4" href="$structllama_1_1ProxyRefOpMixin.html" title=" " alt="" coords="5,107,215,178"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="262,32,461,110"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="77,5,142,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="157,26,263,49,259,52,157,31"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="75,57,144,85"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="159,69,263,70,259,73,159,74"/>
+<area shape="rect" id="Node000004" href="$structllama_1_1ProxyRefOpMixin.html" title=" " alt="" coords="5,109,214,188"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="228,109,264,101,259,103,229,115"/>
 </map>

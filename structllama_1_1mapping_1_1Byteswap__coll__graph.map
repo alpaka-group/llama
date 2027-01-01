@@ -1,5 +1,7 @@
 <map id="llama::mapping::Byteswap&lt; ArrayExtents, RecordDim, InnerMapping &gt;" name="llama::mapping::Byteswap&lt; ArrayExtents, RecordDim, InnerMapping &gt;">
-<area shape="rect" id="node1" title="Mapping that swaps the byte order of all values when loading/storing." alt="" coords="728,13,933,69"/>
-<area shape="rect" id="node2" href="$structllama_1_1mapping_1_1Projection.html" title=" " alt="" coords="400,5,680,76"/>
-<area shape="rect" id="node3" title=" " alt="" coords="5,5,352,76"/>
+<area shape="rect" id="Node000001" title="Mapping that swaps the byte order of all values when loading/storing." alt="" coords="726,14,930,76"/>
+<area shape="rect" id="Node000002" href="$structllama_1_1mapping_1_1Projection.html" title=" " alt="" coords="399,5,678,84"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="694,42,728,45,723,45,694,47"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="5,5,351,84"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="366,42,401,45,396,45,366,47"/>
 </map>

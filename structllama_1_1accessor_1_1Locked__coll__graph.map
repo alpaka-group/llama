@@ -1,4 +1,7 @@
 <map id="llama::accessor::Locked&lt; Mutex &gt;" name="llama::accessor::Locked&lt; Mutex &gt;">
-<area shape="rect" id="node1" title="Locks a mutex during each access to the data structure." alt="" coords="5,109,183,151"/>
-<area shape="rect" id="node2" title=" " alt="" coords="17,5,171,47"/>
+<area shape="rect" id="Node000001" title="Locks a mutex during each access to the data structure." alt="" coords="5,224,182,268"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="17,106,170,151"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="96,165,96,224,91,222,91,168"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="48,5,139,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="94,46,96,106,91,105,93,51"/>
 </map>

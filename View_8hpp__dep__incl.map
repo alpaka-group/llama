@@ -1,13 +1,24 @@
 <map id="/home/runner/work/llama/llama/include/llama/View.hpp" name="/home/runner/work/llama/llama/include/llama/View.hpp">
-<area shape="rect" id="node1" title=" " alt="" coords="609,5,828,47"/>
-<area shape="rect" id="node2" href="$Copy_8hpp.html" title=" " alt="" coords="8,102,227,143"/>
-<area shape="rect" id="node4" href="$Heatmap_8hpp.html" title=" " alt="" coords="251,95,467,151"/>
-<area shape="rect" id="node5" href="$Projection_8hpp.html" title=" " alt="" coords="491,95,707,151"/>
-<area shape="rect" id="node8" href="$Split_8hpp.html" title=" " alt="" coords="731,95,947,151"/>
-<area shape="rect" id="node9" href="$RecordRef_8hpp.html" title=" " alt="" coords="971,102,1224,143"/>
-<area shape="rect" id="node11" href="$Vector_8hpp.html" title=" " alt="" coords="1148,206,1375,247"/>
-<area shape="rect" id="node3" href="$llama_8hpp.html" title=" " alt="" coords="5,206,229,247"/>
-<area shape="rect" id="node6" href="$Byteswap_8hpp.html" title=" " alt="" coords="339,199,555,255"/>
-<area shape="rect" id="node7" href="$ChangeType_8hpp.html" title=" " alt="" coords="579,199,795,255"/>
-<area shape="rect" id="node10" href="$Simd_8hpp.html" title=" " alt="" coords="903,206,1123,247"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="555,5,772,50"/>
+<area shape="rect" id="Node000002" href="$Copy_8hpp.html" title=" " alt="" coords="43,106,260,151"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="538,53,290,101,252,108,250,103,288,95,542,49"/>
+<area shape="rect" id="Node000004" href="$RecordRef_8hpp.html" title=" " alt="" coords="302,106,554,151"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="600,55,480,108,478,103,595,57"/>
+<area shape="rect" id="Node000006" href="$Vector_8hpp.html" title=" " alt="" coords="496,216,722,261"/>
+<area shape="poly" id="edge6_Node000001_Node000006" title=" " alt="" coords="638,61,619,99,612,130,609,161,609,217,605,214,603,161,607,129,615,97,634,64"/>
+<area shape="rect" id="Node000007" href="$Heatmap_8hpp.html" title=" " alt="" coords="629,98,845,160"/>
+<area shape="poly" id="edge7_Node000001_Node000007" title=" " alt="" coords="690,60,717,98,712,97,688,65"/>
+<area shape="rect" id="Node000008" href="$Projection_8hpp.html" title=" " alt="" coords="869,98,1085,160"/>
+<area shape="poly" id="edge8_Node000001_Node000008" title=" " alt="" coords="747,52,884,97,878,97,746,58"/>
+<area shape="rect" id="Node000011" href="$Split_8hpp.html" title=" " alt="" coords="1109,98,1325,160"/>
+<area shape="poly" id="edge11_Node000001_Node000011" title=" " alt="" coords="787,43,936,66,1098,95,1112,101,1106,100,1096,101,936,71,788,49"/>
+<area shape="rect" id="Node000003" href="$llama_8hpp.html" title=" " alt="" coords="5,216,229,261"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="142,164,126,217,122,214,138,168"/>
+<area shape="rect" id="Node000005" href="$Simd_8hpp.html" title=" " alt="" coords="253,216,472,261"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="409,163,377,218,374,213,404,166"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="478,157,575,216,570,215,477,162"/>
+<area shape="rect" id="Node000009" href="$Byteswap_8hpp.html" title=" " alt="" coords="808,208,1023,269"/>
+<area shape="poly" id="edge9_Node000008_Node000009" title=" " alt="" coords="955,172,934,209,931,205,950,174"/>
+<area shape="rect" id="Node000010" href="$ChangeType_8hpp.html" title=" " alt="" coords="1048,208,1263,269"/>
+<area shape="poly" id="edge10_Node000008_Node000010" title=" " alt="" coords="1041,165,1108,208,1103,207,1040,171"/>
 </map>

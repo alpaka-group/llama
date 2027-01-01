@@ -1,6 +1,9 @@
 <map id="llama::mapping::Heatmap&lt; Mapping, Granularity, TCountType &gt;" name="llama::mapping::Heatmap&lt; Mapping, Granularity, TCountType &gt;">
-<area shape="rect" id="node1" title=" " alt="" coords="5,200,197,256"/>
-<area shape="rect" id="node2" title=" " alt="" coords="41,96,119,123"/>
-<area shape="rect" id="node3" title=" " alt="" coords="144,96,269,123"/>
-<area shape="rect" id="node4" title=" " alt="" coords="123,5,290,47"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,222,197,284"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="41,99,118,127"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="86,140,99,222,94,222,82,144"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="143,99,267,127"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="189,139,126,224,122,220,184,140"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="122,5,288,50"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="206,63,208,100,202,98,204,68"/>
 </map>

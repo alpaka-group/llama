@@ -1,3 +1,7 @@
 <map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
-<area shape="rect" id="node1" href="$structllama_1_1RecordRef_1_1Loader.html" title=" " alt="" coords="5,5,232,61"/>
+<area shape="rect" id="Node000000" href="$structllama_1_1Tuple.html" title=" " alt="" coords="5,5,238,33"/>
+<area shape="rect" id="Node000001" href="$structllama_1_1Tuple_3_01TFirstElement_00_01RestElements_8_8_8_01_4.html" title="Tuple class like std::tuple but suitable for use with offloading devices like GPUs." alt="" coords="286,32,495,76"/>
+<area shape="poly" id="edge86_Node000000_Node000001" title=" " alt="" coords="249,33,288,40,282,41,249,38"/>
+<area shape="rect" id="Node000002" href="$structllama_1_1internal_1_1TupleLeaf.html" title=" " alt="" coords="19,58,224,119"/>
+<area shape="poly" id="edge87_Node000002_Node000001" title=" " alt="" coords="239,71,288,67,282,68,240,76"/>
 </map>

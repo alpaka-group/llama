@@ -1,6 +1,9 @@
 <map id="/home/runner/work/llama/llama/include/llama/mapping/SoA.hpp" name="/home/runner/work/llama/llama/include/llama/mapping/SoA.hpp">
-<area shape="rect" id="node1" title=" " alt="" coords="131,5,347,61"/>
-<area shape="rect" id="node2" href="$Copy_8hpp.html" title=" " alt="" coords="8,109,227,151"/>
-<area shape="rect" id="node4" href="$Simd_8hpp.html" title=" " alt="" coords="251,109,471,151"/>
-<area shape="rect" id="node3" href="$llama_8hpp.html" title=" " alt="" coords="5,199,229,240"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="131,5,346,67"/>
+<area shape="rect" id="Node000002" href="$Copy_8hpp.html" title=" " alt="" coords="8,115,226,160"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="188,79,145,117,142,113,191,75"/>
+<area shape="rect" id="Node000004" href="$Simd_8hpp.html" title=" " alt="" coords="250,115,469,160"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="288,75,336,114,331,115,287,80"/>
+<area shape="rect" id="Node000003" href="$llama_8hpp.html" title=" " alt="" coords="5,208,229,252"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="119,173,119,209,115,206,115,177"/>
 </map>
